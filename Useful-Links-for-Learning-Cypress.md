@@ -1,0 +1,6 @@
+## Documentations
+* Cypress Guide: https://docs.cypress.io/guides/getting-started/installing-cypress
+
+## Youtube Tutorials
+* Cypress Complete Beginners Masterclass (Used as starting guide in this project): https://www.youtube.com/watch?v=tRI5ruE7yCA
+* Testing JavaScript with Cypress – Full Course (Can be used as guide for cypress tests inside website code): https://www.youtube.com/watch?v=u8vMu7viCm8
