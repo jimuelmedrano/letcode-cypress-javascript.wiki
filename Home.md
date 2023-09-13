@@ -1,6 +1,8 @@
 # Useful Links for Learning Cypress
 ## Documentations
 * Cypress Guide: https://docs.cypress.io/guides/getting-started/installing-cypress
+* Folder Structure: https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests
+
 
 ## Youtube Tutorials
 * Cypress Complete Beginners Masterclass (Used as starting guide in this project): https://www.youtube.com/watch?v=tRI5ruE7yCA
