@@ -2,6 +2,7 @@
 ## Documentations
 * Cypress Guide: https://docs.cypress.io/guides/getting-started/installing-cypress
 * Folder Structure: https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests
+* Elements: https://docs.cypress.io/guides/core-concepts/introduction-to-cypress#Querying-Elements
 
 
 ## Youtube Tutorials
