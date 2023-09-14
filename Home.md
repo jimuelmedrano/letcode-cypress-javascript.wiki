@@ -4,6 +4,7 @@
 * Folder Structure: https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests
 * Elements: https://docs.cypress.io/guides/core-concepts/introduction-to-cypress#Querying-Elements
 * Element Locators: https://www.browserstack.com/guide/find-html-element-using-cypress-locators
+* Get Text: https://medium.com/@anshita.bhasin/how-to-get-element-text-in-cypress-71c68814d20
 
 
 ## Youtube Tutorials
