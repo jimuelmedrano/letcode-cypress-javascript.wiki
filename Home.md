@@ -15,8 +15,7 @@
 ## Setup/Fixes
 * Github action sample: https://github.com/cypress-io/cypress-example-kitchensink/actions
 Note: For npm run build and start to run, add the following script inside package.json:
-`"scripts": {
-    "cypress:open": "npx cypress open",
+`{
     "build": "npm run lint",
     "start": "node ./scripts/start.js"
   }`
