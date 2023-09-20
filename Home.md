@@ -13,13 +13,7 @@
 * Alerts: https://testersdock.com/cypress-javascript-alert-confirm-prompt/
 
 ## Setup/Fixes
-* Github action sample: https://github.com/cypress-io/cypress-example-kitchensink/actions
-Note: For npm run build and start to run, add the following script inside package.json:
-`{
-    "build": "npm run lint",
-    "start": "node ./scripts/start.js"
-  }`
-
+* Github action setup: https://dev.to/leading-edje/run-your-cypress-tests-in-a-github-workflow-1838
 
 
 ## Youtube Tutorials
