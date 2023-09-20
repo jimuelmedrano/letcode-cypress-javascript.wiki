@@ -12,6 +12,16 @@
 * Select: https://docs.cypress.io/api/commands/select
 * Alerts: https://testersdock.com/cypress-javascript-alert-confirm-prompt/
 
+## Setup/Fixes
+* Github action sample: https://github.com/cypress-io/cypress-example-kitchensink/actions
+Note: For npm run build and start to run, add the following script inside package.json:
+`"scripts": {
+    "cypress:open": "npx cypress open",
+    "build": "npm run lint",
+    "start": "node ./scripts/start.js"
+  }`
+
+
 
 ## Youtube Tutorials
 * Cypress Complete Beginners Masterclass (Used as starting guide in this project): https://www.youtube.com/watch?v=tRI5ruE7yCA
