@@ -10,7 +10,7 @@
 * Use xpath in cypress: https://www.npmjs.com/package/cypress-xpath
 * Long press: https://docs.cypress.io/api/commands/trigger#Mouse-Events
 * Select: https://docs.cypress.io/api/commands/select
-* Alerts: https://www.tutorialspoint.com/cypress/cypress_alerts.htm
+* Alerts: https://testersdock.com/cypress-javascript-alert-confirm-prompt/
 
 
 ## Youtube Tutorials
