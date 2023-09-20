@@ -8,6 +8,7 @@
 * Element Enabled/Disabled: https://webtips.dev/webtips/cypress/check-if-buttons-are-disabled-in-cypress#
 * Use xpath in cypress: https://www.npmjs.com/package/cypress-xpath
 * Long press: https://docs.cypress.io/api/commands/trigger#Mouse-Events
+* Select: https://docs.cypress.io/api/commands/select
 
 
 ## Youtube Tutorials
