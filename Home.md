@@ -13,6 +13,7 @@
 * Alerts: https://testersdock.com/cypress-javascript-alert-confirm-prompt/
 * Frame: https://www.npmjs.com/package/cypress-iframe
 * Handling Inner Frame: https://stackoverflow.com/questions/76101081/how-to-handle-nested-iframes-in-cypress
+* Drag and Drop: https://www.npmjs.com/package/@4tw/cypress-drag-drop
 
 ## Setup/Fixes
 * Github action setup: https://dev.to/leading-edje/run-your-cypress-tests-in-a-github-workflow-1838
