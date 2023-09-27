@@ -11,7 +11,7 @@
 * Long press: https://docs.cypress.io/api/commands/trigger#Mouse-Events
 * Select: https://docs.cypress.io/api/commands/select
 * Alerts: https://testersdock.com/cypress-javascript-alert-confirm-prompt/
-* Frame: https://www.tutorialspoint.com/cypress/cypress_frames.htm
+* Frame: https://www.npmjs.com/package/cypress-iframe
 * Handling Inner Frame: https://stackoverflow.com/questions/76101081/how-to-handle-nested-iframes-in-cypress
 
 ## Setup/Fixes
